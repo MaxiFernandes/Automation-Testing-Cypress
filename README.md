@@ -3,7 +3,7 @@
 [![Cypress Regression Tests](https://github.com/MaxiFernandes/Automation-Testing-Cypress/actions/workflows/cypress.yml/badge.svg)](https://github.com/MaxiFernandes/Automation-Testing-Cypress/actions/workflows/cypress.yml)
 ###
 
-<p align="left">UI Automation Framework built with Cypress using Page Object Model (POM), HTML Reporting, and GitHub Actions CI/CD integration.</p>
+<p align="left">UI and API Automation Framework built with Cypress and JavaScript, implementing Page Object Model (POM), API Interception, HTTP Request/Response Validation, HTML Reporting, and GitHub Actions CI/CD integration.</p>
 
 ###
 
@@ -24,15 +24,19 @@
 
 ###
 
+* UI and API End-to-End Testing
 * Page Object Model (POM)
-* Regression test suite
-* Known bugs isolation
-* HTML reporting
-* Automatic screenshots on failure
-* Video recording
+* API Interception using cy.intercept()
+* API Testing using cy.request()
+* HTTP Request and Response Validation
+* Regression Test Suite
+* Known Bugs Isolation
+* Environment Variables Configuration
+* Clean and Scalable Structure
 * CI/CD with GitHub Actions
-* Environment variables configuration
-* Clean and scalable structure
+* HTML Reporting
+* Automatic Screenshots on Failure
+* Video Recording
 
 ###
 
