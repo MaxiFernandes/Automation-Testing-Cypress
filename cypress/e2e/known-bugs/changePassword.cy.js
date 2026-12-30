@@ -7,7 +7,7 @@ describe('Known Bugs - OrangeHRM', ()=> {
     beforeEach('Ingresar a la pagina', ()=> {
 
         // Visitar la siguiente URL:
-        cy.visit('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login')
+        cy.visit(login)
 
           // Realizar un Login:
           home.enterUsername(username)

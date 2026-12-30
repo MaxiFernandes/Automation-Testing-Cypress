@@ -3,11 +3,11 @@
 class Home {
     // Elementos
     elements = {
-        imagenPrincipal: ()=> cy.get('[alt="company-branding"]'),
-        usernameInput: ()=> cy.get('[name="username"]'),
-        passwordInput: ()=> cy.get('[name="password"]'),
-        loginButton: ()=> cy.get('[type="submit"]'),
-        forgotLink: ()=> cy.get('[class*="login-forgot"] p')
+        imagenPrincipal:                                ()=> cy.get('[alt="company-branding"]'),
+        usernameInput:                                  ()=> cy.get('[name="username"]'),
+        passwordInput:                                  ()=> cy.get('[name="password"]'),
+        loginButton:                                    ()=> cy.get('[type="submit"]'),
+        forgotLink:                                     ()=> cy.get('[class*="login-forgot"] p')
     }
     // Acciones / Funciones
     enterUsername(name){
